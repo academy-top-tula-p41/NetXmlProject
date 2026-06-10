@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<employees>
+	
+	<employee gender="Male">
+		<name>Bobby</name>
+		<birthdate>10.5.2001</birthdate>
+		<position>Manager</position>
+		<salary>120000</salary>
+	</employee>
+	
+	<employee gender="Female">
+		<name>Katty</name>
+		<birthdate>21.10.1997</birthdate>
+		<position>Developer</position>
+		<salary>160000</salary>
+	</employee>
+	
+</employees>
